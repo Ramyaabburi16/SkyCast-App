@@ -1,0 +1,87 @@
+/* Center the whole app */
+body {
+  font-family: Arial, sans-serif;
+  background-image: url("https://thumbs.dreamstime.com/z/weather-forecast-presentation-report-background-beautiful-clouds-aerial-view-aircraft-147712082.jpg") ;
+  background-repeat: no-repeat;  
+  background-size: cover;         
+  background-position: center;    
+  min-height: 100vh;    
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+}
+
+/* Container for weather card */
+.weather-container {
+  background: #0d88cf7a;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.123);
+  text-align: center;
+  width: 350px;
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+/* Heading */
+.weather-container h1 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Input + button */
+.weather-container input[type="search"] {
+  padding: 10px;
+  width: 65%;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.weather-container button {
+  padding: 10px 15px;
+  margin-left: 10px;
+  border: none;
+  border-radius: 8px;
+  background-color: #4a90e2;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.weather-container button:hover {
+  background-color: #357ab8;
+}
+
+/* Weather info box */
+.weather-info {
+  margin-top: 20px;
+  text-align: left;
+}
+
+.weather-info h3 {
+  margin: 8px 0;
+  font-weight: normal;
+  color: #444;
+}
+
+/* Smooth fade animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+
+
+
+
+/* Container for weather card */
+.weather-container-res {
+  background: #0d88cf7a;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.123);
+  text-align: center;
+  width: 350px;
+  animation: fadeIn 0.6s ease-in-out;
+}
